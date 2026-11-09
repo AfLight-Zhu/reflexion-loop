@@ -1,0 +1,57 @@
+[project]
+name = "reflexion-loop"
+version = "0.3.0"
+description = "Reflexion Loop：生成 → 评估 → 反思 → 改进的自我修正循环引擎，内置防死循环守卫与短长期记忆"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Zhu Guanghui", email = "guanghui.zhu@example.com" }]
+keywords = ["llm", "reflexion", "self-refine", "agent", "loop", "evaluation"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "pydantic>=2.5,<3",
+    "pydantic-settings>=2.1,<3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4,<10",
+    "ruff>=0.4",
+    "mypy>=1.8",
+]
+
+[project.scripts]
+reflexion-loop = "reflexion_loop.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["src"]
+filterwarnings = ["error"]
+
+[tool.ruff]
+line-length = 105
+target-version = "py310"
+src = ["src", "tests", "examples", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["B008"]
+
+[tool.mypy]
+python_version = "3.10"
+ignore_missing_imports = true
+warn_unused_ignores = true
+files = ["src"]
