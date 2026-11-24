@@ -63,6 +63,12 @@ class ReflectionError(ReflexionError):
     code = "reflection_error"
 
 
+class MemoryStoreError(ReflexionError):
+    """长期记忆持久化失败（路径不可写、内容损坏等）。"""
+
+    code = "memory_store_error"
+
+
 class TraceExportError(ReflexionError):
     """轨迹导出失败（路径不可写等）。"""
 
