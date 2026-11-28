@@ -15,6 +15,7 @@ from pydantic import ValidationError
 
 from .errors import EvaluatorError, ReflexionError, TaskValidationError
 from .models import EvaluationResult, Issue, TaskSpec
+from .parsing import extract_json_object as _extract_json_object
 from .providers import ChatMessage, LLMProvider
 
 _EMOJI_RE = re.compile("[\U0001f300-\U0001faff\u2600-\u27bf\u2728]")
@@ -406,22 +407,6 @@ _EVAL_SYSTEM_PROMPT = (
     "你是严格的质量评估器。按任务目标与规则给候选打分（0~1），列出具体问题与修改建议。"
     "只输出一个 JSON 对象，不要输出解释文字或 Markdown 代码块。"
 )
-
-
-def _extract_json_object(text: str) -> dict[str, Any]:
-    """从模型输出中提取第一个 JSON 对象（容忍 ```json 代码块包裹）。"""
-    stripped = text.strip()
-    if stripped.startswith("```"):
-        stripped = re.sub(r"^```[a-zA-Z]*\s*", "", stripped)
-        stripped = re.sub(r"\s*```$", "", stripped)
-    start = stripped.find("{")
-    end = stripped.rfind("}")
-    if start == -1 or end <= start:
-        raise ValueError("输出中未找到 JSON 对象")
-    payload: Any = json.loads(stripped[start : end + 1])
-    if not isinstance(payload, dict):
-        raise ValueError("JSON 顶层必须是对象")
-    return payload
 
 
 class LLMEvaluator(BaseEvaluator):
