@@ -68,13 +68,14 @@ class RuleReflector(BaseReflector):
         ordered = [a for a in mapped if a not in failed_actions] + [a for a in mapped if a in failed_actions]
         ordered = ordered[: self._max_actions]
 
-        # 3) 长期记忆：召回同类任务、相同问题上的成功经验；成功的行动提前
+        # 3) 长期记忆：召回同类任务、相同问题上的成功经验（只保留对本轮候选行动有效的经验）
         lessons: list[Lesson] = []
-        if memory is not None:
-            lessons = memory.recall(
-                task.task_type, [issue.code for issue in issues], limit=self._max_lessons
+        if memory is not None and ordered:
+            candidates = memory.recall(
+                task.task_type, [issue.code for issue in issues], limit=max(self._max_lessons * 4, 8)
             )
-            if lessons and ordered:
+            lessons = [lesson for lesson in candidates if lesson.action in ordered][: self._max_lessons]
+            if lessons:
                 learned = [lesson.action for lesson in lessons]
                 ordered.sort(key=lambda a: learned.index(a) if a in learned else len(learned))
 
