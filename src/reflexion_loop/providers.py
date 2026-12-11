@@ -112,13 +112,13 @@ class OpenAICompatProvider(LLMProvider):
     name = "openai_compat"
 
     def __init__(self, *, base_url: str, api_key: str, model: str, timeout_s: float = 30.0) -> None:
-        if not api_key:
+        if not api_key or not api_key.strip():
             raise ProviderError("OpenAICompatProvider 需要非空 api_key")
-        if not model:
+        if not model or not model.strip():
             raise ProviderError("OpenAICompatProvider 需要非空 model")
         self._base_url = base_url.rstrip("/")
-        self._api_key = api_key
-        self._model = model
+        self._api_key = api_key.strip()
+        self._model = model.strip()
         self._timeout_s = timeout_s
 
     @property
