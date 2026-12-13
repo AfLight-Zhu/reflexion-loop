@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="460" viewBox="0 0 980 460" role="img" aria-label="score progression chart">
+<title>Reflexion Loop score progression (schematic)</title>
+<rect x="0" y="0" width="980" height="460" rx="14" fill="#0d1117"/>
+<rect x="0.5" y="0.5" width="979" height="459" rx="14" fill="none" stroke="#30363d" stroke-width="1"/>
+<text x="34" y="36" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#e6edf3">分数逐轮提升：Reflexion Loop 在两个内置场景的收敛轨迹</text>
+<text x="34" y="58" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b949e">示意图（Schematic）：由 scripts/render_screenshots.py 运行离线 Demo 生成，数据为示例/demo 数据；横轴 iter 0 为初始候选。</text>
+<line x1="34.0" y1="90.0" x2="60.0" y2="90.0" stroke="#58a6ff" stroke-width="3"/>
+<text x="68.0" y="94.5" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">文案 copywriting-001</text>
+<line x1="235.1" y1="90.0" x2="261.1" y2="90.0" stroke="#bc8cff" stroke-width="3"/>
+<text x="269.1" y="94.5" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">SQL 修复 sql-repair-001</text>
+<line x1="454.7" y1="90.0" x2="480.7" y2="90.0" stroke="#3fb950" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="488.7" y="94.5" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">文案阈值 0.90</text>
+<line x1="601.7" y1="90.0" x2="627.7" y2="90.0" stroke="#f0883e" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="635.7" y="94.5" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">SQL 阈值 0.95</text>
+<line x1="78.0" y1="352.0" x2="934.0" y2="352.0" stroke="#30363d" stroke-width="1"/>
+<text x="66.0" y="356.0" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="end">0.0</text>
+<line x1="78.0" y1="330.2" x2="934.0" y2="330.2" stroke="#21262d" stroke-width="1"/>
+<text x="66.0" y="334.2" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="end">0.1</text>
+<line x1="78.0" y1="308.4" x2="934.0" y2="308.4" stroke="#21262d" stroke-width="1"/>
+<text x="66.0" y="312.4" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="end">0.2</text>
+<line x1="78.0" y1="286.6" x2="934.0" y2="286.6" stroke="#21262d" stroke-width="1"/>
+<text x="66.0" y="290.6" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="end">0.3</text>
+<line x1="78.0" y1="264.8" x2="934.0" y2="264.8" stroke="#21262d" stroke-width="1"/>
+<text x="66.0" y="268.8" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="end">0.4</text>
+<line x1="78.0" y1="243.0" x2="934.0" y2="243.0" stroke="#21262d" stroke-width="1"/>
+<text x="66.0" y="247.0" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="end">0.5</text>
+<line x1="78.0" y1="221.2" x2="934.0" y2="221.2" stroke="#21262d" stroke-width="1"/>
+<text x="66.0" y="225.2" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="end">0.6</text>
+<line x1="78.0" y1="199.4" x2="934.0" y2="199.4" stroke="#21262d" stroke-width="1"/>
+<text x="66.0" y="203.4" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="end">0.7</text>
+<line x1="78.0" y1="177.6" x2="934.0" y2="177.6" stroke="#21262d" stroke-width="1"/>
+<text x="66.0" y="181.6" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="end">0.8</text>
+<line x1="78.0" y1="155.8" x2="934.0" y2="155.8" stroke="#21262d" stroke-width="1"/>
+<text x="66.0" y="159.8" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="end">0.9</text>
+<line x1="78.0" y1="134.0" x2="934.0" y2="134.0" stroke="#30363d" stroke-width="1"/>
+<text x="66.0" y="138.0" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="end">1.0</text>
+<line x1="78.0" y1="134.0" x2="78.0" y2="352.0" stroke="#21262d" stroke-width="1"/>
+<text x="78.0" y="374.0" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="middle">iter 0 (initial)</text>
+<line x1="292.0" y1="134.0" x2="292.0" y2="352.0" stroke="#21262d" stroke-width="1"/>
+<text x="292.0" y="374.0" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="middle">iter 1</text>
+<line x1="506.0" y1="134.0" x2="506.0" y2="352.0" stroke="#21262d" stroke-width="1"/>
+<text x="506.0" y="374.0" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="middle">iter 2</text>
+<line x1="720.0" y1="134.0" x2="720.0" y2="352.0" stroke="#21262d" stroke-width="1"/>
+<text x="720.0" y="374.0" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="middle">iter 3</text>
+<line x1="934.0" y1="134.0" x2="934.0" y2="352.0" stroke="#21262d" stroke-width="1"/>
+<text x="934.0" y="374.0" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="middle">iter 4</text>
+<line x1="78.0" y1="144.9" x2="934.0" y2="144.9" stroke="#f0883e" stroke-width="1.6" stroke-dasharray="6 5" opacity="0.85"/>
+<rect x="85.0" y="126.4" width="87.0" height="16.5" rx="3.5" fill="#0d1117" opacity="0.86"/>
+<text x="90.0" y="137.9" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="11.5" fill="#f0883e" font-weight="600" text-anchor="start">SQL 阈值 0.95</text>
+<line x1="78.0" y1="155.8" x2="934.0" y2="155.8" stroke="#3fb950" stroke-width="1.6" stroke-dasharray="6 5" opacity="0.85"/>
+<rect x="85.0" y="161.3" width="87.2" height="16.5" rx="3.5" fill="#0d1117" opacity="0.86"/>
+<text x="90.0" y="172.8" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3fb950" font-weight="600" text-anchor="start">文案阈值 0.90</text>
+<polyline points="78.0,319.3 292.0,274.6 506.0,203.8 720.0,158.9 934.0,137.6" fill="none" stroke="#58a6ff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="78.0" cy="319.3" r="4.6" fill="#0d1117" stroke="#58a6ff" stroke-width="2.4"/>
+<rect x="82.0" y="326.8" width="44.2" height="16.5" rx="3.5" fill="#0d1117" opacity="0.86"/>
+<text x="87.0" y="338.3" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="11.5" fill="#58a6ff" font-weight="600" text-anchor="start">0.150</text>
+<circle cx="292.0" cy="274.6" r="4.6" fill="#0d1117" stroke="#58a6ff" stroke-width="2.4"/>
+<rect x="269.9" y="282.1" width="44.2" height="16.5" rx="3.5" fill="#0d1117" opacity="0.86"/>
+<text x="292.0" y="293.6" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="11.5" fill="#58a6ff" font-weight="600" text-anchor="middle">0.355</text>
+<circle cx="506.0" cy="203.8" r="4.6" fill="#0d1117" stroke="#58a6ff" stroke-width="2.4"/>
+<rect x="483.9" y="211.3" width="44.2" height="16.5" rx="3.5" fill="#0d1117" opacity="0.86"/>
+<text x="506.0" y="222.8" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="11.5" fill="#58a6ff" font-weight="600" text-anchor="middle">0.680</text>
+<circle cx="720.0" cy="158.9" r="4.6" fill="#0d1117" stroke="#58a6ff" stroke-width="2.4"/>
+<rect x="697.9" y="166.4" width="44.2" height="16.5" rx="3.5" fill="#0d1117" opacity="0.86"/>
+<text x="720.0" y="177.9" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="11.5" fill="#58a6ff" font-weight="600" text-anchor="middle">0.886</text>
+<circle cx="934.0" cy="137.6" r="4.6" fill="#0d1117" stroke="#58a6ff" stroke-width="2.4"/>
+<rect x="911.9" y="145.1" width="44.2" height="16.5" rx="3.5" fill="#0d1117" opacity="0.86"/>
+<text x="934.0" y="156.6" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="11.5" fill="#58a6ff" font-weight="600" text-anchor="middle">0.983</text>
+<polyline points="78.0,330.2 292.0,232.1 506.0,199.4 720.0,166.7 934.0,134.0" fill="none" stroke="#bc8cff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="78.0" cy="330.2" r="4.6" fill="#0d1117" stroke="#bc8cff" stroke-width="2.4"/>
+<rect x="82.0" y="308.7" width="44.2" height="16.5" rx="3.5" fill="#0d1117" opacity="0.86"/>
+<text x="87.0" y="320.2" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="11.5" fill="#bc8cff" font-weight="600" text-anchor="start">0.100</text>
+<circle cx="292.0" cy="232.1" r="4.6" fill="#0d1117" stroke="#bc8cff" stroke-width="2.4"/>
+<rect x="269.9" y="210.6" width="44.2" height="16.5" rx="3.5" fill="#0d1117" opacity="0.86"/>
+<text x="292.0" y="222.1" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="11.5" fill="#bc8cff" font-weight="600" text-anchor="middle">0.550</text>
+<circle cx="506.0" cy="199.4" r="4.6" fill="#0d1117" stroke="#bc8cff" stroke-width="2.4"/>
+<rect x="483.9" y="177.9" width="44.2" height="16.5" rx="3.5" fill="#0d1117" opacity="0.86"/>
+<text x="506.0" y="189.4" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="11.5" fill="#bc8cff" font-weight="600" text-anchor="middle">0.700</text>
+<circle cx="720.0" cy="166.7" r="4.6" fill="#0d1117" stroke="#bc8cff" stroke-width="2.4"/>
+<rect x="697.9" y="145.2" width="44.2" height="16.5" rx="3.5" fill="#0d1117" opacity="0.86"/>
+<text x="720.0" y="156.7" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="11.5" fill="#bc8cff" font-weight="600" text-anchor="middle">0.850</text>
+<circle cx="934.0" cy="134.0" r="4.6" fill="#0d1117" stroke="#bc8cff" stroke-width="2.4"/>
+<rect x="911.9" y="112.5" width="44.2" height="16.5" rx="3.5" fill="#0d1117" opacity="0.86"/>
+<text x="934.0" y="124.0" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="11.5" fill="#bc8cff" font-weight="600" text-anchor="middle">1.000</text>
+<text x="34" y="440" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8b949e">两个场景均以 quality_met 收敛：文案 0.150 → 0.983（5 次评估），SQL 修复 0.100 → 1.000（5 次评估）。</text>
+</svg>

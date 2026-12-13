@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="403" viewBox="0 0 980 403" role="img" aria-label="python examples/demo_sql_repair_loop.py --threshold 0.95">
+<title>python examples/demo_sql_repair_loop.py --threshold 0.95</title>
+<rect x="0" y="0" width="980" height="403" rx="14" fill="#0d1117"/>
+<rect x="0.5" y="0.5" width="979" height="402" rx="14" fill="none" stroke="#30363d" stroke-width="1"/>
+<path d="M0 40 H980" stroke="#30363d" stroke-width="1"/>
+<circle cx="22" cy="20" r="6" fill="#ff5f56"/>
+<circle cx="42" cy="20" r="6" fill="#ffbd2e"/>
+<circle cx="62" cy="20" r="6" fill="#27c93f"/>
+<text x="94" y="24.5" font-family="'Cascadia Mono', Consolas, 'Courier New', 'Microsoft YaHei', 'PingFang SC', monospace" font-size="12.5" fill="#8b949e">python examples/demo_sql_repair_loop.py --threshold 0.95</text>
+<text x="28" y="80" font-family="'Cascadia Mono', Consolas, 'Courier New', 'Microsoft YaHei', 'PingFang SC', monospace" font-size="13" fill="#58a6ff" font-weight="600" xml:space="preserve">Reflexion Loop Trace ─ task=sql-repair-001  type=sql_repair</text>
+<text x="28" y="101" font-family="'Cascadia Mono', Consolas, 'Courier New', 'Microsoft YaHei', 'PingFang SC', monospace" font-size="13" fill="#3fb950" xml:space="preserve">termination : quality_met</text>
+<text x="28" y="122" font-family="'Cascadia Mono', Consolas, 'Courier New', 'Microsoft YaHei', 'PingFang SC', monospace" font-size="13" fill="#8b949e" xml:space="preserve">detail      : 得分 1.0000 达到质量阈值 0.9500</text>
+<text x="28" y="143" font-family="'Cascadia Mono', Consolas, 'Courier New', 'Microsoft YaHei', 'PingFang SC', monospace" font-size="13" fill="#8b949e" xml:space="preserve">  it  score      delta   tokens  action                progress</text>
+<text x="28" y="164" font-family="'Cascadia Mono', Consolas, 'Courier New', 'Microsoft YaHei', 'PingFang SC', monospace" font-size="13" fill="#c9d1d9" xml:space="preserve">   0  0.1000   +0.1000      133  initial               </text>
+<text x="457.0" y="164" font-family="'Cascadia Mono', Consolas, 'Courier New', 'Microsoft YaHei', 'PingFang SC', monospace" font-size="13" fill="#3fb950" xml:space="preserve">██░░░░░░░░░░░░░░░░░░</text>
+<text x="28" y="185" font-family="'Cascadia Mono', Consolas, 'Courier New', 'Microsoft YaHei', 'PingFang SC', monospace" font-size="13" fill="#c9d1d9" xml:space="preserve">   1  0.5500   +0.4500      445  add_aggregation       </text>
+<text x="457.0" y="185" font-family="'Cascadia Mono', Consolas, 'Courier New', 'Microsoft YaHei', 'PingFang SC', monospace" font-size="13" fill="#3fb950" xml:space="preserve">███████████░░░░░░░░░</text>
+<text x="28" y="206" font-family="'Cascadia Mono', Consolas, 'Courier New', 'Microsoft YaHei', 'PingFang SC', monospace" font-size="13" fill="#c9d1d9" xml:space="preserve">   2  0.7000   +0.1500      381  fix_date_range        </text>
+<text x="457.0" y="206" font-family="'Cascadia Mono', Consolas, 'Courier New', 'Microsoft YaHei', 'PingFang SC', monospace" font-size="13" fill="#3fb950" xml:space="preserve">██████████████░░░░░░</text>
+<text x="28" y="227" font-family="'Cascadia Mono', Consolas, 'Courier New', 'Microsoft YaHei', 'PingFang SC', monospace" font-size="13" fill="#c9d1d9" xml:space="preserve">   3  0.8500   +0.1500      291  fix_order_desc        </text>
+<text x="457.0" y="227" font-family="'Cascadia Mono', Consolas, 'Courier New', 'Microsoft YaHei', 'PingFang SC', monospace" font-size="13" fill="#3fb950" xml:space="preserve">█████████████████░░░</text>
+<text x="28" y="248" font-family="'Cascadia Mono', Consolas, 'Courier New', 'Microsoft YaHei', 'PingFang SC', monospace" font-size="13" fill="#c9d1d9" xml:space="preserve">   4  1.0000   +0.1500      240  add_limit             </text>
+<text x="457.0" y="248" font-family="'Cascadia Mono', Consolas, 'Courier New', 'Microsoft YaHei', 'PingFang SC', monospace" font-size="13" fill="#3fb950" xml:space="preserve">████████████████████</text>
+<text x="28" y="269" font-family="'Cascadia Mono', Consolas, 'Courier New', 'Microsoft YaHei', 'PingFang SC', monospace" font-size="13" fill="#8b949e" xml:space="preserve">best        : iter 4  score=1.0000  (initial 0.1000, +0.9000)</text>
+<text x="28" y="290" font-family="'Cascadia Mono', Consolas, 'Courier New', 'Microsoft YaHei', 'PingFang SC', monospace" font-size="13" fill="#8b949e" xml:space="preserve">tokens      : 1490 used  (memory_hits=0, degraded=False)</text>
+<text x="28" y="311" font-family="'Cascadia Mono', Consolas, 'Courier New', 'Microsoft YaHei', 'PingFang SC', monospace" font-size="13" fill="#8b949e" xml:space="preserve">elapsed     : 1.80 ms  (evaluations=5)</text>
+<text x="28" y="332" font-family="'Cascadia Mono', Consolas, 'Courier New', 'Microsoft YaHei', 'PingFang SC', monospace" font-size="13" fill="#8b949e" xml:space="preserve">answer      :</text>
+<text x="28" y="353" font-family="'Cascadia Mono', Consolas, 'Courier New', 'Microsoft YaHei', 'PingFang SC', monospace" font-size="13" fill="#e6edf3" xml:space="preserve">SELECT channel, SUM(amount) AS total_amount FROM orders WHERE status = 'completed' AND created_at &gt;= '2026-01-01' AND</text>
+<text x="28" y="374" font-family="'Cascadia Mono', Consolas, 'Courier New', 'Microsoft YaHei', 'PingFang SC', monospace" font-size="13" fill="#e6edf3" xml:space="preserve"> created_at &lt; '2027-01-01' GROUP BY channel ORDER BY total_amount DESC LIMIT 5</text>
+</svg>
