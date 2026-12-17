@@ -3,6 +3,11 @@
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 风格，版本号遵循语义化版本。
 所有演示分数与 token 数均来自离线 `SimulatedActor` + 规则评估器的示例/demo 数据。
 
+## [0.3.1] - 2026-12-17
+
+### Changed
+- `.env.example` 与 README 补充 DeepSeek 接入示例（`REFLEXION_LLM_PROVIDER=openai_compat` + `https://api.deepseek.com` + `deepseek-chat`）。
+
 ## [0.3.0] - 2026-12-15
 
 ### 新增

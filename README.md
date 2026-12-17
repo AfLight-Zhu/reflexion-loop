@@ -59,6 +59,11 @@ python -m pytest -q
 
 # 4) 看长期记忆如何跨任务复用
 python examples/demo_memory_reuse.py
+
+# 5) 可选：切换真实 LLM（DeepSeek，OpenAI 兼容网关）跑完整 loop
+export REFLEXION_LLM_PROVIDER=openai_compat REFLEXION_LLM_BASE_URL=https://api.deepseek.com \
+  REFLEXION_LLM_MODEL=deepseek-chat REFLEXION_LLM_API_KEY=sk-你的密钥
+PYTHONPATH=src python -m reflexion_loop.cli --scenario copywriting
 ```
 
 > 未执行 `pip install -e .` 时，用 `PYTHONPATH=src python -m reflexion_loop.cli --scenario all`；
